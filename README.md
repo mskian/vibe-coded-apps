@@ -15,15 +15,15 @@ All APKs are signed. Download links point directly to the APK files in the `apks
 <!-- APK-LIST-START -->
 ## Android apps
 
-### buzzit — v1.1.0
+### buzzit — v1.1.4
 
 A lightweight, 100% offline Android notification scheduler and watch alert companion powered by the Gadgetbridge Intent API.
 
 - [Download APK](apks/buzzit-release-signed.apk)
 - **Checks:** ✅ Signed · ✅ R8 Minified · ✅ Obfuscated
-- **Permissions:** `POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED`, `SCHEDULE_EXACT_ALARM`, `VIBRATE`
+- **Permissions:** `POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED`, `SCHEDULE_EXACT_ALARM`, `VIBRATE`, `WAKE_LOCK`
 - **Signing certificate SHA-256:** `DD6FD9AD1630A597207CBC970E0ED8A9A08EAFEDE05BDF97723F3E148F8CDAB6`
-- **APK SHA-256:** `0F8A66ACCF6E6B85DD7CE3177F2FAC448A06F1CA25E410A2370B52D6E67A9419`
+- **APK SHA-256:** `D6D59390A8179A8EC83427C2A3C4665A46AE9AB24A6E846B9FE12A18FCAE1F3B`
 
 ### Cricket — v1.4.0
 
