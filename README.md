@@ -125,6 +125,16 @@ Material 3 Expressive OpenWrt LuCI RPC router manager for Android.
 - **Signing certificate SHA-256:** `DD6FD9AD1630A597207CBC970E0ED8A9A08EAFEDE05BDF97723F3E148F8CDAB6`
 - **APK SHA-256:** `C1D9F5FE5C67E04A731E5B9DF0733CA8825D01F7AE18B183C68DD70ACCC0AB40`
 
+### QKnotes — v1.0.0
+
+Write, organize & sync quotes and Tamil kavithai live on Nextcloud via WebDAV.
+
+- [Download APK](apks/QKnotes-release-signed.apk)
+- **Checks:** ✅ Signed · ✅ R8 Minified · ✅ Obfuscated
+- **Permissions:** `ACCESS_NETWORK_STATE`, `INTERNET`
+- **Signing certificate SHA-256:** `DD6FD9AD1630A597207CBC970E0ED8A9A08EAFEDE05BDF97723F3E148F8CDAB6`
+- **APK SHA-256:** `0561B82F0BD0C76F18582B855A8C50895256E5BFFDF67CC03F5FD21F59E86B8B`
+
 ### Random Words — v1.2.2
 
 Discover random English words with their definitions and pronunciations from an offline library, complete with a home screen widget.
