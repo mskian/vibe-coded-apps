@@ -85,16 +85,6 @@ Browse and view Tamil kavithai images in a clean Material 3 Compose gallery.
 - **Signing certificate SHA-256:** `C63772E0FCC56FCE37048EABAD8FD5907130E6CC120E96C8E7693A4C9D9E01BC`
 - **APK SHA-256:** `C21FA942DC59440371B7CAFD506B5B8C2F0378F2203204F7426536D8AC7F8B75`
 
-### n8nwc — v1.3.1
-
-n8n webhook trigger client for Android.
-
-- [Download APK](apks/n8nwc-release-signed.apk)
-- **Checks:** ✅ Signed · ✅ R8 Minified · ✅ Obfuscated
-- **Permissions:** `ACCESS_NETWORK_STATE`, `INTERNET`
-- **Signing certificate SHA-256:** `DD6FD9AD1630A597207CBC970E0ED8A9A08EAFEDE05BDF97723F3E148F8CDAB6`
-- **APK SHA-256:** `35EFA4CBF95FE7A6D95BF317D83F68FCA3FE4B632C5DF627613222E210141C38`
-
 ### newgoals — v1.6.1
 
 Privacy-first New Year goals and daily habits tracker.
@@ -133,7 +123,7 @@ Write, organize & sync quotes and Tamil kavithai live on Nextcloud via WebDAV.
 - **Checks:** ✅ Signed · ✅ R8 Minified · ✅ Obfuscated
 - **Permissions:** `ACCESS_NETWORK_STATE`, `INTERNET`
 - **Signing certificate SHA-256:** `DD6FD9AD1630A597207CBC970E0ED8A9A08EAFEDE05BDF97723F3E148F8CDAB6`
-- **APK SHA-256:** `0561B82F0BD0C76F18582B855A8C50895256E5BFFDF67CC03F5FD21F59E86B8B`
+- **APK SHA-256:** `9A8DAFB897A5EB8C675CAD7A70D8D11764630B16644AC5D3E6F794A779C0D777`
 
 ### Random Words — v1.2.2
 
@@ -204,6 +194,16 @@ Browse offline Tamil Kavithai and Kadhal quotes for message inspiration, complet
 - **Permissions:** `ACCESS_NETWORK_STATE`, `INTERNET`, `com.android.vending.CHECK_LICENSE`
 - **Signing certificate SHA-256:** `CECF51C058CC81A14568CC5039187804D464F90009B6BCE1AAFE18ED8F439F90`
 - **APK SHA-256:** `A68DF7BC7BC0C0669C34248BB0B4BCB6973B27DE59F1602935991042945E7148`
+
+### TapTrigger — v1.3.1
+
+webhook trigger client for Android.
+
+- [Download APK](apks/TapTrigger-release-signed.apk)
+- **Checks:** ✅ Signed · ✅ R8 Minified · ✅ Obfuscated
+- **Permissions:** `ACCESS_NETWORK_STATE`, `INTERNET`
+- **Signing certificate SHA-256:** `DD6FD9AD1630A597207CBC970E0ED8A9A08EAFEDE05BDF97723F3E148F8CDAB6`
+- **APK SHA-256:** `C796007F3085ED91683EA70BF96756DAC802E96A2CDE517794B1C75D743C2F9F`
 
 ### Watchlist — v1.4.1
 
