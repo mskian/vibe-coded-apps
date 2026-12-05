@@ -221,9 +221,9 @@ Offline-first Material 3 Expressive movies and web series watchlist tracker.
 
 - [Download APK](apks/Watchlist-release-signed.apk)
 - **Checks:** ✅ Signed · ✅ R8 Minified · ✅ Obfuscated
-- **Permissions:** `USE_BIOMETRIC`
-- **Signing certificate SHA-256:** `DD6FD9AD1630A597207CBC970E0ED8A9A08EAFEDE05BDF97723F3E148F8CDAB6`
-- **APK SHA-256:** `B1F3C7A1BF4A57C20D1DD25E9C0E73CD5564831F90B8FA3D82269461CF3B8AF1`
+- **Permissions:** `USE_BIOMETRIC`, `com.android.vending.CHECK_LICENSE`
+- **Signing certificate SHA-256:** `B5D9DEABD83A5B33DB482D7D755A1C5AC8F1AA37BD5FFF06DAD3ADEA20FFC52D`
+- **APK SHA-256:** `918170370D991DB47F619574912EA35AAF8281E9C4C9E2979C25D08D19754859`
 
 <!-- APK-LIST-END -->
 
