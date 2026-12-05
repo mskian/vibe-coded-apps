@@ -121,9 +121,9 @@ Write, organize & sync quotes and Tamil kavithai live on Nextcloud via WebDAV.
 
 - [Download APK](apks/QKnotes-release-signed.apk)
 - **Checks:** ✅ Signed · ✅ R8 Minified · ✅ Obfuscated
-- **Permissions:** `ACCESS_NETWORK_STATE`, `INTERNET`
-- **Signing certificate SHA-256:** `DD6FD9AD1630A597207CBC970E0ED8A9A08EAFEDE05BDF97723F3E148F8CDAB6`
-- **APK SHA-256:** `9A8DAFB897A5EB8C675CAD7A70D8D11764630B16644AC5D3E6F794A779C0D777`
+- **Permissions:** `ACCESS_NETWORK_STATE`, `INTERNET`, `com.android.vending.CHECK_LICENSE`
+- **Signing certificate SHA-256:** `9642F7FC708A94A284E34D29F651D95A8D01964D3FEB3935F89468E6643057BD`
+- **APK SHA-256:** `E7B10D7C90FB5183E0993EA8A0A72B1D308E64ECA4CB0BB95CABCF90F0E6E6D4`
 
 ### Random Words — v1.2.2
 
@@ -201,9 +201,19 @@ webhook trigger client for Android.
 
 - [Download APK](apks/TapTrigger-release-signed.apk)
 - **Checks:** ✅ Signed · ✅ R8 Minified · ✅ Obfuscated
-- **Permissions:** `ACCESS_NETWORK_STATE`, `INTERNET`
-- **Signing certificate SHA-256:** `DD6FD9AD1630A597207CBC970E0ED8A9A08EAFEDE05BDF97723F3E148F8CDAB6`
-- **APK SHA-256:** `C796007F3085ED91683EA70BF96756DAC802E96A2CDE517794B1C75D743C2F9F`
+- **Permissions:** `ACCESS_NETWORK_STATE`, `INTERNET`, `com.android.vending.CHECK_LICENSE`
+- **Signing certificate SHA-256:** `5013C691973B48DD11879A4229DB8DD00416DD56A72B8D0CE8B78907A42E02A8`
+- **APK SHA-256:** `D1341D25EA49E88C1CCBA07CB5D65F3CB6481A6715E920A11DCAF35DFEEA0E57`
+
+### TrackIT — v1.0.0
+
+TrackIT is a simple, minimal, and 100% offline app built to help you manage your daily expenses, monthly bills, and money people owe you — all in Indian Rupees (₹).
+
+- [Download APK](apks/TrackIT-release-signed.apk)
+- **Checks:** ✅ Signed · ✅ R8 Minified · ✅ Obfuscated
+- **Permissions:** `POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED`, `SCHEDULE_EXACT_ALARM`, `USE_BIOMETRIC`, `VIBRATE`, `com.android.vending.CHECK_LICENSE`
+- **Signing certificate SHA-256:** `7B05F5C36E52D4785005FC6657A55541DA5FF7DAB70083DB01B5ACC1E62C5171`
+- **APK SHA-256:** `CE4E3C62326962167D0E5832073F23CB43E98DE2E60818B32F74F8CCC7B51A96`
 
 ### Watchlist — v1.4.1
 
